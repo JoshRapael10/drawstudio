@@ -17,25 +17,15 @@
   --acc:#e7b943;
 }
 
-*{
-  box-sizing:border-box;
-  -webkit-tap-highlight-color:transparent;
-}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 
-html{
-  min-height:100%;
-  scroll-behavior:smooth;
-}
+html{min-height:100%;scroll-behavior:smooth}
 
 body{
   margin:0;
   min-height:100vh;
   min-height:100dvh;
-  padding:
-    max(8px,env(safe-area-inset-top))
-    max(8px,env(safe-area-inset-right))
-    max(12px,env(safe-area-inset-bottom))
-    max(8px,env(safe-area-inset-left));
+  padding:max(8px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));
   font:16px system-ui,sans-serif;
   background:
     radial-gradient(ellipse at 12% 4%,rgba(218,163,49,.13),transparent 36%),
@@ -45,9 +35,7 @@ body{
   overflow-x:hidden;
 }
 
-button,input,select{
-  font:inherit;
-}
+button,input,select{font:inherit}
 
 .wrap{
   width:100%;
@@ -114,26 +102,11 @@ button,input,select{
   animation-delay:var(--float-delay,0s);
 }
 
-.doodle:nth-child(1){
-  left:5%;top:17%;width:75px;height:75px;
-  --float-time:14s;
-}
-.doodle:nth-child(2){
-  right:7%;top:25%;width:62px;height:62px;
-  --float-time:17s;--float-delay:-4s;
-}
-.doodle:nth-child(3){
-  left:8%;bottom:16%;width:82px;height:82px;
-  --float-time:16s;--float-delay:-7s;
-}
-.doodle:nth-child(4){
-  right:9%;bottom:14%;width:65px;height:65px;
-  --float-time:13s;--float-delay:-3s;
-}
-.doodle:nth-child(5){
-  right:23%;top:8%;width:48px;height:48px;
-  --float-time:15s;--float-delay:-8s;
-}
+.doodle:nth-child(1){left:5%;top:17%;width:75px;height:75px;--float-time:14s}
+.doodle:nth-child(2){right:7%;top:25%;width:62px;height:62px;--float-time:17s;--float-delay:-4s}
+.doodle:nth-child(3){left:8%;bottom:16%;width:82px;height:82px;--float-time:16s;--float-delay:-7s}
+.doodle:nth-child(4){right:9%;bottom:14%;width:65px;height:65px;--float-time:13s;--float-delay:-3s}
+.doodle:nth-child(5){right:23%;top:8%;width:48px;height:48px;--float-time:15s;--float-delay:-8s}
 
 @keyframes floatDoodle{
   0%,100%{transform:translateY(0) rotate(-5deg);opacity:.48}
@@ -169,22 +142,13 @@ body::before{
   padding:10px 12px;
   border:1px solid rgba(255,224,157,.17);
   border-radius:16px;
-  background:linear-gradient(
-    135deg,
-    rgba(255,246,218,.085),
-    rgba(255,218,133,.025)
-  );
+  background:linear-gradient(135deg,rgba(255,246,218,.085),rgba(255,218,133,.025));
   backdrop-filter:blur(16px);
   -webkit-backdrop-filter:blur(16px);
-  box-shadow:
-    0 7px 22px rgba(0,0,0,.17),
-    inset 0 1px 0 rgba(255,255,255,.07);
+  box-shadow:0 7px 22px rgba(0,0,0,.17),inset 0 1px 0 rgba(255,255,255,.07);
 }
 
-.topbar .bar{
-  margin:0;
-  flex-shrink:0;
-}
+.topbar .bar{margin:0;flex-shrink:0}
 
 .brand-lockup{
   display:flex;
@@ -219,11 +183,7 @@ body::before{
   font-size:9px;
 }
 
-.brand-logo-space img{
-  width:100%;
-  height:100%;
-  object-fit:contain;
-}
+.brand-logo-space img{width:100%;height:100%;object-fit:contain}
 
 /* ===== BUTTONS ===== */
 
@@ -244,11 +204,7 @@ button,select,.txt{
   color:var(--ink);
   border-radius:10px;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.055);
-  transition:
-    background .2s ease,
-    border-color .2s ease,
-    box-shadow .2s ease,
-    transform .2s ease;
+  transition:background .2s ease,border-color .2s ease,box-shadow .2s ease,transform .2s ease;
 }
 
 button{cursor:pointer}
@@ -260,9 +216,7 @@ button:hover,select:hover,.txt:hover{
 
 button:active{transform:scale(.97)}
 
-button:focus-visible,
-select:focus-visible,
-input:focus-visible{
+button:focus-visible,select:focus-visible,input:focus-visible{
   outline:2px solid #f2c75e;
   outline-offset:2px;
 }
@@ -275,28 +229,12 @@ button.on,button.pri{
   box-shadow:0 4px 16px rgba(221,167,48,.18);
 }
 
-button.on:hover,button.pri:hover{
-  background:linear-gradient(135deg,#ffe49a,#e8b642);
-}
+button.on:hover,button.pri:hover{background:linear-gradient(135deg,#ffe49a,#e8b642)}
 
-label{
-  display:flex;
-  align-items:center;
-  gap:6px;
-  color:var(--muted);
-}
+label{display:flex;align-items:center;gap:6px;color:var(--muted)}
 
-input[type=checkbox]{
-  width:21px;
-  height:21px;
-  accent-color:var(--acc);
-}
-
-input[type=range]{
-  width:120px;
-  max-width:100%;
-  accent-color:var(--acc);
-}
+input[type=checkbox]{width:21px;height:21px;accent-color:var(--acc)}
+input[type=range]{width:120px;max-width:100%;accent-color:var(--acc)}
 
 select{color-scheme:dark}
 select option{background:#211b10;color:#fff8e7}
@@ -342,12 +280,7 @@ input[type=color]{
   box-shadow:0 0 0 4px rgba(231,185,67,.14);
 }
 
-.sw.h{
-  width:38px;
-  height:38px;
-  aspect-ratio:auto;
-  min-height:0;
-}
+.sw.h{width:38px;height:38px;aspect-ratio:auto;min-height:0}
 
 /* ===== GLASS PANELS ===== */
 
@@ -355,25 +288,16 @@ input[type=color]{
   position:relative;
   isolation:isolate;
   overflow:hidden;
-  background:linear-gradient(
-    135deg,
-    rgba(255,246,218,.105),
-    rgba(255,218,133,.035)
-  );
+  background:linear-gradient(135deg,rgba(255,246,218,.105),rgba(255,218,133,.035));
   border:1px solid rgba(255,224,157,.19);
   border-radius:14px;
   padding:14px;
   margin:10px 0;
   backdrop-filter:blur(18px);
   -webkit-backdrop-filter:blur(18px);
-  box-shadow:
-    0 8px 24px rgba(0,0,0,.22),
-    inset 0 1px 0 rgba(255,255,255,.09);
+  box-shadow:0 8px 24px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.09);
   transform-style:preserve-3d;
-  transition:
-    transform .18s ease-out,
-    border-color .25s ease,
-    box-shadow .25s ease;
+  transition:transform .18s ease-out,border-color .25s ease,box-shadow .25s ease;
 }
 
 .panel>*{position:relative;z-index:1}
@@ -393,12 +317,7 @@ input[type=color]{
   inset:0;
   z-index:0;
   pointer-events:none;
-  background:radial-gradient(
-    circle 190px at var(--mx,50%) var(--my,50%),
-    rgba(255,211,105,.22),
-    rgba(232,177,63,.075) 45%,
-    transparent 75%
-  );
+  background:radial-gradient(circle 190px at var(--mx,50%) var(--my,50%),rgba(255,211,105,.22),rgba(232,177,63,.075) 45%,transparent 75%);
   opacity:0;
   transition:opacity .25s ease;
 }
@@ -410,12 +329,7 @@ input[type=color]{
   z-index:0;
   pointer-events:none;
   border-radius:inherit;
-  background:linear-gradient(
-    135deg,
-    rgba(255,250,228,.09),
-    transparent 45%,
-    rgba(235,184,78,.045)
-  );
+  background:linear-gradient(135deg,rgba(255,250,228,.09),transparent 45%,rgba(235,184,78,.045));
 }
 
 #stage-panel{padding:10px}
@@ -424,12 +338,8 @@ input[type=color]{
 @media(hover:hover) and (pointer:fine){
   .panel:hover{
     border-color:rgba(255,215,119,.52);
-    box-shadow:
-      0 12px 32px rgba(0,0,0,.25),
-      0 0 18px rgba(232,177,63,.19),
-      inset 0 1px 0 rgba(255,255,255,.15);
+    box-shadow:0 12px 32px rgba(0,0,0,.25),0 0 18px rgba(232,177,63,.19),inset 0 1px 0 rgba(255,255,255,.15);
   }
-
   .panel:hover::before{opacity:1}
   #stage-panel:hover{transform:none!important}
 }
@@ -446,13 +356,8 @@ input[type=color]{
   border-radius:10px;
   touch-action:none;
   cursor:crosshair;
-  background:repeating-conic-gradient(
-    #d8cda9 0 25%,
-    #fff8e8 0 50%
-  ) 0 0/20px 20px;
-  box-shadow:
-    inset 0 0 0 1px rgba(255,255,255,.12),
-    0 5px 20px rgba(0,0,0,.2);
+  background:repeating-conic-gradient(#d8cda9 0 25%,#fff8e8 0 50%) 0 0/20px 20px;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 5px 20px rgba(0,0,0,.2);
 }
 
 #world{
@@ -470,33 +375,35 @@ input[type=color]{
   pointer-events:none;
 }
 
-.edge{
-  position:absolute;
-  top:10%;
-  height:80%;
-  width:36px;
-  z-index:5;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  font-size:12px;
-  background:rgba(46,35,14,.82);
-  color:#ffe8a6;
-  border:1px solid rgba(255,218,133,.35);
-  border-radius:19px;
-  padding:6px 0;
-  backdrop-filter:blur(10px);
-  -webkit-backdrop-filter:blur(10px);
+/* Sliders now sit BELOW the canvas */
+
+.canvas-controls{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-top:10px;
 }
 
-.edge input{
-  writing-mode:vertical-lr;
-  direction:rtl;
-  -webkit-appearance:slider-vertical;
-  width:26px;
-  height:auto;
-  flex:1;
+.canvas-control{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:7px;
+  min-width:0;
+  padding:9px 11px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:rgba(255,246,220,.06);
+  color:var(--muted);
+  font-size:13px;
 }
+
+.canvas-control input{
+  width:100%;
+  min-width:0;
+}
+
+.edge{display:none}
 
 .hide{display:none!important}
 
@@ -525,12 +432,7 @@ input[type=color]{
   overflow:hidden;
 }
 
-.item img{
-  width:100%;
-  border-radius:7px;
-  cursor:pointer;
-  display:block;
-}
+.item img{width:100%;border-radius:7px;cursor:pointer;display:block}
 
 #lib{
   position:fixed;
@@ -558,23 +460,14 @@ input[type=color]{
   box-shadow:0 20px 70px rgba(0,0,0,.45);
 }
 
-#code{
-  text-transform:uppercase;
-  min-width:0;
-  flex:1;
-}
+#code{text-transform:uppercase;min-width:0;flex:1}
 
 /* ===== TABLET ===== */
 
 @media(max-width:800px){
   .wrap{max-width:100%}
-
   .panel{padding:12px}
-
-  #pal{
-    grid-template-columns:repeat(10,minmax(0,1fr));
-    gap:6px;
-  }
+  #pal{grid-template-columns:repeat(10,minmax(0,1fr));gap:6px}
 }
 
 /* ===== MOBILE ===== */
@@ -582,175 +475,222 @@ input[type=color]{
 @media(max-width:600px){
 
   body{
-    padding:
-      max(6px,env(safe-area-inset-top))
-      max(6px,env(safe-area-inset-right))
-      max(12px,env(safe-area-inset-bottom))
-      max(6px,env(safe-area-inset-left));
-    font-size:15px;
+    padding:max(6px,env(safe-area-inset-top)) max(6px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(6px,env(safe-area-inset-left));
+    font-size:14px;
+  }
+
+  .wrap{
+    width:92%;
+    max-width:390px;
+    margin-left:auto;
+    margin-right:auto;
   }
 
   .topbar{
     display:flex;
     flex-direction:column;
     align-items:stretch;
-    gap:10px;
-    padding:10px;
+    gap:8px;
+    padding:9px;
   }
 
   .topbar .bar{
     width:100%;
     display:grid;
     grid-template-columns:1fr 1fr;
+    gap:6px;
   }
 
-  .topbar .bar button{
-    width:100%;
-  }
+  .topbar .bar button{width:100%}
 
   .brand-lockup{
     margin:0;
     width:100%;
     justify-content:flex-start;
-    gap:10px;
+    gap:8px;
   }
 
   .brand-title{
     flex:1;
     min-width:0;
-    font-size:clamp(16px,4.5vw,23px);
+    font-size:clamp(14px,4vw,19px);
     overflow-wrap:anywhere;
   }
 
   .brand-logo-space{
-    width:54px;
-    height:50px;
-    flex-basis:54px;
+    width:44px;
+    height:42px;
+    flex-basis:44px;
   }
 
   .panel{
-    padding:11px;
-    margin:9px 0;
-    border-radius:12px;
+    padding:9px;
+    margin:8px 0;
+    border-radius:11px;
   }
 
   .panel-title{
-    font-size:13px;
-    margin-bottom:9px;
+    font-size:12px;
+    margin-bottom:8px;
   }
 
-  .panel .bar{
-    gap:7px;
-  }
+  .panel .bar{gap:5px}
 
-  .panel button,
-  .panel select,
-  .panel .txt{
-    min-height:43px;
-    padding:8px 10px;
-    font-size:14px;
+  .panel button,.panel select,.panel .txt{
+    min-height:36px;
+    padding:6px 8px;
+    font-size:12px;
   }
 
   #pal{
     grid-template-columns:repeat(6,minmax(0,1fr));
+    gap:5px;
+  }
+
+  .sw{min-height:0;border-radius:6px}
+  .sw.h{width:29px;height:29px}
+
+  #hex{width:85px;flex:1}
+
+  input[type=color]{width:38px;height:36px}
+
+  #stage{
+    height:48dvh;
+    min-height:250px;
+    max-height:440px;
+  }
+
+  .canvas-controls{
+    gap:7px;
+    margin-top:8px;
+  }
+
+  .canvas-control{
+    padding:7px;
+    gap:5px;
+    font-size:11px;
+  }
+
+  .canvas-control input{width:100%}
+
+  input[type=range]{width:90px}
+
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+  #lib .box{padding:10px;max-height:88vh;max-height:88dvh}
+
+  .doodle{opacity:.42;width:48px;height:48px}
+}
+
+/* ===== NARROW PORTRAIT PHONES ===== */
+
+@media(max-width:600px) and (orientation:portrait){
+
+  body{
+    padding-left:0;
+    padding-right:0;
+  }
+
+  .wrap{
+    width:88%;
+    max-width:350px;
+  }
+
+  .topbar{
+    padding:8px;
     gap:7px;
   }
 
-  .sw{
-    min-height:0;
-    border-radius:7px;
+  .brand-title{
+    font-size:clamp(13px,3.6vw,16px);
+    letter-spacing:.035em;
   }
 
-  .sw.h{
-    width:32px;
-    height:32px;
+  .brand-logo-space{
+    width:38px;
+    height:38px;
+    flex-basis:38px;
   }
 
-  #hex{
-    width:95px;
-    flex:1;
+  .panel{
+    padding:8px;
+    margin:7px 0;
   }
+
+  .panel .bar{gap:5px}
+
+  .panel button,.panel select,.panel .txt{
+    min-height:34px;
+    padding:5px 7px;
+    font-size:11px;
+  }
+
+  #pal{
+    grid-template-columns:repeat(6,minmax(0,1fr));
+    gap:5px;
+  }
+
+  .sw{border-radius:5px}
 
   #stage{
-    height:58vh;
-    height:58dvh;
-    min-height:290px;
-    max-height:620px;
+    height:44dvh;
+    min-height:230px;
+    max-height:390px;
   }
 
-  .edge{
-    width:32px;
-    border-radius:16px;
-    font-size:10px;
+  .canvas-controls{gap:6px}
+
+  .canvas-control{
+    padding:6px;
+    font-size:11px;
   }
 
-  .edge input{width:23px}
-
-  input[type=range]{width:100px}
-
-  .grid{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
-
-  #lib .box{
-    padding:11px;
-    max-height:88vh;
-    max-height:88dvh;
-  }
-
-  .doodle{
-    opacity:.42;
-    width:48px;
-    height:48px;
-  }
+  .grid{gap:7px}
 }
 
 /* ===== VERY SMALL PHONES ===== */
 
 @media(max-width:380px){
 
-  body{font-size:14px}
+  body{font-size:13px}
+
+  .wrap{width:88%;max-width:320px}
 
   .brand-title{
-    font-size:15px;
+    font-size:12px;
     letter-spacing:.025em;
   }
 
   .brand-logo-space{
-    width:46px;
-    height:44px;
-    flex-basis:46px;
+    width:35px;
+    height:35px;
+    flex-basis:35px;
   }
 
-  .panel{padding:9px}
+  .panel{padding:7px}
 
-  .panel .bar{gap:5px}
+  .panel .bar{gap:4px}
 
-  .panel button,
-  .panel select,
-  .panel .txt{
-    font-size:13px;
-    padding:7px 8px;
+  .panel button,.panel select,.panel .txt{
+    font-size:10px;
+    padding:5px 6px;
   }
 
-  #pal{gap:5px}
-
-  input[type=range]{width:85px}
+  #pal{gap:4px}
 
   #stage{
-    height:54vh;
-    height:54dvh;
-    min-height:270px;
+    height:42dvh;
+    min-height:220px;
   }
 
-  .edge{
-    width:29px;
-  }
+  .canvas-control{font-size:10px}
 }
 
 /* ===== LANDSCAPE PHONES ===== */
 
 @media(max-height:500px) and (orientation:landscape){
+
+  .wrap{width:100%;max-width:1100px}
 
   #stage{
     height:65vh;
@@ -758,15 +698,9 @@ input[type=color]{
     min-height:230px;
   }
 
-  .topbar{
-    flex-direction:row;
-    align-items:center;
-  }
+  .topbar{flex-direction:row;align-items:center}
 
-  .brand-lockup{
-    width:auto;
-    margin-left:auto;
-  }
+  .brand-lockup{width:auto;margin-left:auto}
 
   .brand-title{font-size:17px}
 }
@@ -825,7 +759,6 @@ input[type=color]{
 <div class="wrap">
 
   <div class="topbar">
-
     <div class="bar">
       <button id="tDraw" class="on">Draw</button>
       <button id="tFeed">Posts</button>
@@ -837,7 +770,6 @@ input[type=color]{
         <img src="sinag.png" alt="Sinagtala Logo" style="width:80%;height:80%;object-fit:contain;">
       </div>
     </div>
-
   </div>
 
   <div id="drawView">
@@ -856,7 +788,6 @@ input[type=color]{
 
     <section class="panel">
       <h2 class="panel-title">Drawing tools</h2>
-
       <div class="bar">
         <button class="tl on" data-t="brush">Brush</button>
         <button class="tl" data-t="eraser">Eraser</button>
@@ -879,7 +810,6 @@ input[type=color]{
 
     <section class="panel">
       <h2 class="panel-title">Brush settings</h2>
-
       <div class="bar">
         <label>Stabilize
           <input type="range" id="stab" min="0" max="100" value="30">
@@ -915,24 +845,24 @@ input[type=color]{
       <h2 class="panel-title">Canvas</h2>
 
       <div id="stage">
-
-        <div class="edge" style="left:6px" title="Brush size">
-          <span>Sz</span>
-          <input type="range" id="size" min="1" max="80" value="6">
-        </div>
-
-        <div class="edge" style="right:6px" title="Opacity">
-          <span>Op</span>
-          <input type="range" id="op" min="5" max="100" value="100">
-        </div>
-
         <div id="world"></div>
+      </div>
+
+      <div class="canvas-controls">
+        <label class="canvas-control">
+          Brush Size
+          <input type="range" id="size" min="1" max="80" value="6">
+        </label>
+
+        <label class="canvas-control">
+          Opacity
+          <input type="range" id="op" min="5" max="100" value="100">
+        </label>
       </div>
     </section>
 
     <section class="panel">
       <h2 class="panel-title">Layers</h2>
-
       <div class="bar">
         <span id="layers" class="bar" style="margin:0"></span>
         <button id="addL" aria-label="Add layer">+</button>
@@ -958,7 +888,6 @@ input[type=color]{
 
     <section class="panel">
       <h2 class="panel-title">Save and share</h2>
-
       <div class="bar">
         <select id="fmt" aria-label="File format">
           <option value="png">PNG (transparent)</option>
@@ -969,7 +898,6 @@ input[type=color]{
         <button id="lbtn">Library</button>
         <button id="post" class="pri">Post</button>
       </div>
-
       <div id="msg"></div>
     </section>
 
@@ -984,15 +912,12 @@ input[type=color]{
 
 <div id="lib" class="hide">
   <div class="box">
-
     <div class="bar">
       <input class="txt" id="code" placeholder="Type a code" maxlength="6">
       <button id="open" class="pri">Open</button>
       <button id="closeLib" style="margin-left:auto">Close</button>
     </div>
-
     <div id="libGrid" class="grid"></div>
-
   </div>
 </div>
 
@@ -1005,13 +930,11 @@ input[type=color]{
 
   for(let i=0;i<110;i++){
     const star=document.createElement("span");
-
     star.className="star"+(Math.random()>.82?" big":"");
     star.style.left=(Math.random()*100)+"%";
     star.style.top=(Math.random()*100)+"%";
     star.style.setProperty("--duration",(2+Math.random()*5)+"s");
     star.style.setProperty("--delay",(-Math.random()*7)+"s");
-
     field.appendChild(star);
   }
 })();
@@ -1072,13 +995,10 @@ const toApp=t=>{
 const glassCards=document.querySelectorAll(".panel");
 
 if(window.matchMedia("(hover:hover) and (pointer:fine)").matches){
-
   glassCards.forEach(card=>{
-
     const isCanvas=card.id==="stage-panel";
 
     card.addEventListener("pointermove",e=>{
-
       const rect=card.getBoundingClientRect();
       const x=e.clientX-rect.left;
       const y=e.clientY-rect.top;
@@ -1104,14 +1024,12 @@ if(window.matchMedia("(hover:hover) and (pointer:fine)").matches){
       card.style.setProperty("--mx","50%");
       card.style.setProperty("--my","50%");
     });
-
   });
 }
 
 /* ===== LAYERS ===== */
 
 function addLayer(fill){
-
   const c=document.createElement("canvas");
   c.width=W;
   c.height=H;
@@ -1125,15 +1043,12 @@ function addLayer(fill){
 
   world.insertBefore(c,tc);
 
-  L.push({
-    c,x,vis:true,blend:"normal",lock:false
-  });
+  L.push({c,x,vis:true,blend:"normal",lock:false});
 
   selLayer(L.length-1);
 }
 
 function selLayer(i){
-
   act=i;
 
   const l=L[i];
@@ -1145,13 +1060,10 @@ function selLayer(i){
   $("layers").innerHTML="";
 
   L.forEach((_,k)=>{
-
     const b=document.createElement("button");
-
     b.textContent="L"+(k+1);
     b.className=k===act?"on":"";
     b.onclick=()=>selLayer(k);
-
     $("layers").appendChild(b);
   });
 }
@@ -1175,7 +1087,6 @@ $("lock").onchange=e=>{
 };
 
 function flat(opaque){
-
   const c=document.createElement("canvas");
   c.width=W;
   c.height=H;
@@ -1189,10 +1100,7 @@ function flat(opaque){
 
   L.forEach(l=>{
     if(!l.vis)return;
-
-    x.globalCompositeOperation=
-      l.blend==="normal"?"source-over":l.blend;
-
+    x.globalCompositeOperation=l.blend==="normal"?"source-over":l.blend;
     x.drawImage(l.c,0,0);
   });
 
@@ -1203,20 +1111,14 @@ function flat(opaque){
 
 function applyView(){
   const v=view;
-
-  world.style.transform=
-    `translate(${v.x}px,${v.y}px) rotate(${v.r}rad) scale(${v.s})`;
+  world.style.transform=`translate(${v.x}px,${v.y}px) rotate(${v.r}rad) scale(${v.s})`;
 }
 
 world.style.width=W+"px";
 world.style.height=H+"px";
 
 function fit(){
-
-  const s=Math.min(
-    stage.clientWidth/W,
-    stage.clientHeight/H
-  );
+  const s=Math.min(stage.clientWidth/W,stage.clientHeight/H);
 
   view={
     x:(stage.clientWidth-W*s)/2,
@@ -1229,7 +1131,6 @@ function fit(){
 }
 
 function toW(cx,cy){
-
   const b=stage.getBoundingClientRect();
 
   const dx=cx-b.left-view.x;
@@ -1245,7 +1146,6 @@ function toW(cx,cy){
 }
 
 $("fit").onclick=fit;
-
 addEventListener("resize",fit);
 
 /* ===== UNDO AND REDO ===== */
@@ -1256,16 +1156,12 @@ const snap=ids=>ids.map(l=>({
 
 function pushU(en){
   undoS.push(en);
-
   if(undoS.length>25)undoS.shift();
-
   redoS=[];
 }
 
 function swap(from,to){
-
   const en=from.pop();
-
   if(!en)return;
 
   to.push(snap(en.map(o=>o.l)));
@@ -1279,9 +1175,7 @@ $("undo").onclick=()=>swap(undoS,redoS);
 $("redo").onclick=()=>swap(redoS,undoS);
 
 function wipe(){
-
   L.forEach((l,i)=>{
-
     l.x.clearRect(0,0,W,H);
 
     if(i===0){
@@ -1301,7 +1195,6 @@ $("clear").onclick=()=>{
 const rgb=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
 
 function toHsl(h){
-
   let[r,g,b]=rgb(h).map(v=>v/255);
 
   const mx=Math.max(r,g,b);
@@ -1313,15 +1206,11 @@ function toHsl(h){
   let hh=0,s=0;
 
   if(d){
-
     s=d/(1-Math.abs(2*l-1));
-
     hh=mx===r?((g-b)/d)%6:
        mx===g?(b-r)/d+2:
        (r-g)/d+4;
-
     hh*=60;
-
     if(hh<0)hh+=360;
   }
 
@@ -1329,7 +1218,6 @@ function toHsl(h){
 }
 
 function fromHsl(h,s,l){
-
   h=((h%360)+360)%360;
 
   const c=(1-Math.abs(2*l-1))*s;
@@ -1347,7 +1235,6 @@ function fromHsl(h,s,l){
 }
 
 function setColor(c){
-
   color=c;
 
   if(tool==="eraser")setTool("brush");
@@ -1364,7 +1251,6 @@ function setColor(c){
   $("harm").innerHTML="";
 
   [180,30,-30,120,-120].forEach(d=>{
-
     const hx=fromHsl(h+d,s,l);
     const e=document.createElement("div");
 
@@ -1377,7 +1263,6 @@ function setColor(c){
 }
 
 COLORS.forEach(c=>{
-
   const d=document.createElement("div");
 
   d.className="sw";
@@ -1391,7 +1276,6 @@ COLORS.forEach(c=>{
 $("picker").oninput=e=>setColor(e.target.value);
 
 $("hex").onchange=e=>{
-
   let v=e.target.value.trim();
 
   if(v[0]!=="#")v="#"+v;
@@ -1406,7 +1290,6 @@ $("hex").onchange=e=>{
 /* ===== TOOLS ===== */
 
 function setTool(t){
-
   tool=t;
 
   document.querySelectorAll(".tl").forEach(b=>{
@@ -1421,7 +1304,6 @@ document.querySelectorAll(".tl").forEach(b=>{
 /* ===== BRUSH ENGINE ===== */
 
 const MAP={
-
   off:[p=>p],
 
   v:[
@@ -1435,7 +1317,6 @@ const MAP={
   ],
 
   r:[...Array(6)].map((_,k)=>p=>{
-
     const a=k*Math.PI/3;
     const c=Math.cos(a);
     const s=Math.sin(a);
@@ -1455,7 +1336,6 @@ const prs=e=>
   Math.max(.08,e.pressure):1;
 
 function dab(a,b,pr,tl,tool_){
-
   const er=(tool_||tool)==="eraser";
   const x=er?L[act].x:tx;
 
@@ -1466,8 +1346,7 @@ function dab(a,b,pr,tl,tool_){
   x.lineWidth=sz;
   x.strokeStyle=x.fillStyle=color;
 
-  x.globalCompositeOperation=
-    er?"destination-out":"source-over";
+  x.globalCompositeOperation=er?"destination-out":"source-over";
 
   if(br==="soft"){
     x.shadowBlur=sz*.7;
@@ -1475,22 +1354,18 @@ function dab(a,b,pr,tl,tool_){
   }
 
   MAP[$("sym").value].forEach(f=>{
-
     const A=f(a);
     const B=f(b);
 
     if(br==="pencil"&&!er){
-
       const n=Math.ceil(dist(A,B)/2)+1;
 
       for(let i=0;i<n;i++){
-
         const t=i/n;
         const px=A.x+(B.x-A.x)*t;
         const py=A.y+(B.y-A.y)*t;
 
         for(let k=0;k<4;k++){
-
           x.globalAlpha=.35;
           x.beginPath();
 
@@ -1503,16 +1378,12 @@ function dab(a,b,pr,tl,tool_){
 
           x.fill();
         }
-
       }
-
     }else{
-
       x.beginPath();
       x.moveTo(A.x,A.y);
       x.lineTo(B.x,B.y);
       x.stroke();
-
     }
   });
 
@@ -1524,7 +1395,6 @@ function dab(a,b,pr,tl,tool_){
 /* ===== FILL ===== */
 
 function doFill(p){
-
   const x0=Math.round(p.x);
   const y0=Math.round(p.y);
 
@@ -1554,7 +1424,6 @@ function doFill(p){
     Math.abs(ref[i*4+2]-b0)<=tol;
 
   while(stack.length){
-
     const i=stack.pop();
     const x=i%W;
     const y=(i/W)|0;
@@ -1572,7 +1441,6 @@ function doFill(p){
     ];
 
     for(const j of n){
-
       if(j>=0&&!seen[j]&&ok(j)){
         seen[j]=1;
         stack.push(j);
@@ -1585,7 +1453,6 @@ function doFill(p){
 }
 
 function eyedrop(p){
-
   if(p.x<0||p.y<0||p.x>=W||p.y>=H)return;
 
   const d=flat(true).getContext("2d").getImageData(
@@ -1602,7 +1469,6 @@ function eyedrop(p){
 let st=null;
 
 function begin(e){
-
   const p=toW(e.clientX,e.clientY);
 
   st={
@@ -1634,7 +1500,6 @@ function begin(e){
 }
 
 function moveStroke(e){
-
   const s=st;
 
   if(!s||s.snapped||s.tool==="fill")return;
@@ -1660,18 +1525,14 @@ function moveStroke(e){
 }
 
 function hold(){
-
   clearTimeout(st.tm);
 
   st.tm=setTimeout(()=>{
-
     const s=st;
 
     if(!s)return;
 
-    const moved=Math.max(...s.pts.map(q=>
-      dist(q,s.pts[0])
-    ));
+    const moved=Math.max(...s.pts.map(q=>dist(q,s.pts[0])));
 
     if(moved<6/view.s){
       eyedrop(s.pts[0]);
@@ -1682,12 +1543,10 @@ function hold(){
     if(s.tool==="brush"&&$("qs").checked){
       snapShape(s);
     }
-
   },550);
 }
 
 function snapShape(s){
-
   const a=s.pts[0];
   const b=s.pts[s.pts.length-1];
 
@@ -1700,12 +1559,9 @@ function snapShape(s){
   const ch=dist(a,b);
 
   if(ch/len>.85){
-
     tx.clearRect(0,0,W,H);
     dab(a,b,1,0);
-
   }else if(ch<len*.25){
-
     const xs=s.pts.map(q=>q.x);
     const ys=s.pts.map(q=>q.y);
 
@@ -1718,7 +1574,6 @@ function snapShape(s){
     tx.clearRect(0,0,W,H);
 
     for(let i=0;i<48;i++){
-
       const t1=i/48*Math.PI*2;
       const t2=(i+1)/48*Math.PI*2;
 
@@ -1728,7 +1583,6 @@ function snapShape(s){
         1,0
       );
     }
-
   }else{
     return;
   }
@@ -1737,7 +1591,6 @@ function snapShape(s){
 }
 
 function cancelStroke(){
-
   if(!st)return;
 
   clearTimeout(st.tm);
@@ -1751,7 +1604,6 @@ function cancelStroke(){
 }
 
 function endStroke(){
-
   const s=st;
 
   if(!s)return;
@@ -1803,12 +1655,9 @@ const ang=(a,b)=>Math.atan2(b.y-a.y,b.x-a.x);
 stage.addEventListener("contextmenu",e=>e.preventDefault());
 
 stage.addEventListener("pointerdown",e=>{
-
-  if(e.target.closest(".edge"))return;
+  if(st&&st.type==="pen"&&e.pointerType==="touch")return;
 
   if(e.pointerType==="pen")penSeen=true;
-
-  if(st&&st.type==="pen"&&e.pointerType==="touch")return;
 
   stage.setPointerCapture(e.pointerId);
 
@@ -1818,17 +1667,13 @@ stage.addEventListener("pointerdown",e=>{
   });
 
   if(P.size===1){
-
     if(!(e.pointerType==="touch"&&penSeen)){
       begin(e);
     }
-
   }else{
-
     if(st)cancelStroke();
 
     if(!g){
-
       const[a,b]=[...P.values()];
       const m=mid(a,b);
 
@@ -1843,17 +1688,13 @@ stage.addEventListener("pointerdown",e=>{
         trav:0,
         ratio:1
       };
-
     }else{
-
       g.max=Math.max(g.max,P.size);
-
     }
   }
 });
 
 stage.addEventListener("pointermove",e=>{
-
   const p=P.get(e.pointerId);
 
   if(!p)return;
@@ -1862,7 +1703,6 @@ stage.addEventListener("pointermove",e=>{
   p.y=e.clientY;
 
   if(g){
-
     if(P.size<2)return;
 
     const[a,b]=[...P.values()];
@@ -1885,11 +1725,7 @@ stage.addEventListener("pointermove",e=>{
     };
 
     g.ratio=d/g.d0;
-    g.trav=Math.max(
-      g.trav,
-      dist(m,g.m0),
-      Math.abs(d-g.d0)
-    );
+    g.trav=Math.max(g.trav,dist(m,g.m0),Math.abs(d-g.d0));
 
     applyView();
     return;
@@ -1901,7 +1737,6 @@ stage.addEventListener("pointermove",e=>{
 });
 
 function up(e){
-
   if(!P.has(e.pointerId))return;
 
   if(st&&st.id===e.pointerId){
@@ -1911,18 +1746,14 @@ function up(e){
   P.delete(e.pointerId);
 
   if(g&&P.size===0){
-
     const dt=performance.now()-g.t;
 
     if(dt<300){
-
       if(g.max===2&&g.ratio<.8&&g.trav>40){
         fit();
       }else if(g.trav<12){
-
         if(g.max===2)swap(undoS,redoS);
         else if(g.max>=3)swap(redoS,undoS);
-
       }
     }
 
@@ -1944,9 +1775,7 @@ const HD={
 };
 
 async function dbSave(row){
-
   if(!useDB){
-
     const a=JSON.parse(localStorage.getItem("drawings")||"{}");
 
     a[row.code]={
@@ -1972,9 +1801,7 @@ async function dbSave(row){
 }
 
 async function dbList(posted){
-
   if(!useDB){
-
     return Object.values(
       JSON.parse(localStorage.getItem("drawings")||"{}")
     )
@@ -1995,9 +1822,7 @@ async function dbList(posted){
 }
 
 async function dbGet(code){
-
   if(!useDB){
-
     return JSON.parse(
       localStorage.getItem("drawings")||"{}"
     )[code]||null;
@@ -2017,7 +1842,6 @@ async function dbGet(code){
 let currentCode=null;
 
 function newCode(){
-
   const a="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
   let s="";
 
@@ -2029,7 +1853,6 @@ function newCode(){
 }
 
 async function persist(posted){
-
   const code=currentCode||newCode();
 
   await dbSave({
@@ -2044,13 +1867,10 @@ async function persist(posted){
 }
 
 function loadImage(src){
-
   return new Promise((res,rej)=>{
-
     const i=new Image();
 
     i.onload=()=>{
-
       pushU(snap(L.map((_,k)=>k)));
 
       wipe();
@@ -2059,9 +1879,7 @@ function loadImage(src){
       const w=i.width*k;
       const h=i.height*k;
 
-      L[0].x.drawImage(
-        i,(W-w)/2,(H-h)/2,w,h
-      );
+      L[0].x.drawImage(i,(W-w)/2,(H-h)/2,w,h);
 
       res();
     };
@@ -2074,9 +1892,7 @@ function loadImage(src){
 /* ===== SAVE ===== */
 
 $("save").onclick=async()=>{
-
   try{
-
     const code=await persist(false);
     const f=$("fmt").value;
 
@@ -2091,38 +1907,29 @@ $("save").onclick=async()=>{
 
     say("Saved to library. Code: "+code);
     toApp("saved:"+code);
-
   }catch(e){
-
     say("Save failed: "+e.message);
-
   }
 };
 
 /* ===== POST ===== */
 
 $("post").onclick=async()=>{
-
   try{
-
     const code=await persist(true);
 
     say("Posted! Code: "+code);
     toApp("posted:"+code);
 
     showTab("feed");
-
   }catch(e){
-
     say("Post failed: "+e.message);
-
   }
 };
 
 /* ===== LIBRARY AND FEED ===== */
 
 function card(x,badge){
-
   const d=document.createElement("div");
 
   d.className="item";
@@ -2140,22 +1947,18 @@ function card(x,badge){
 }
 
 async function openLib(){
-
   $("lib").classList.remove("hide");
   $("libGrid").textContent="Loading...";
 
   try{
-
     const rows=await dbList(false);
 
     $("libGrid").textContent=rows.length?"":"Nothing saved yet.";
 
     rows.forEach(x=>{
-
       const d=card(x,true);
 
       d.querySelector("img").onclick=async()=>{
-
         try{
           await loadImage(x.image);
           currentCode=x.code;
@@ -2164,16 +1967,12 @@ async function openLib(){
         }catch(e){
           say(e.message);
         }
-
       };
 
       $("libGrid").appendChild(d);
     });
-
   }catch(e){
-
     $("libGrid").textContent="Error: "+e.message;
-
   }
 }
 
@@ -2183,13 +1982,11 @@ $("closeLib").onclick=()=>
   $("lib").classList.add("hide");
 
 $("open").onclick=async()=>{
-
   const code=$("code").value.trim().toUpperCase();
 
   if(!code)return;
 
   try{
-
     const row=await dbGet(code);
 
     if(!row){
@@ -2202,18 +1999,14 @@ $("open").onclick=async()=>{
     currentCode=code;
     $("lib").classList.add("hide");
     say("Loaded "+code);
-
   }catch(e){
-
     $("libGrid").textContent="Error: "+e.message;
-
   }
 };
 
 /* ===== TAB SWITCHING ===== */
 
 async function showTab(t){
-
   $("drawView").classList.toggle("hide",t==="feed");
   $("feedView").classList.toggle("hide",t!=="feed");
 
@@ -2221,11 +2014,9 @@ async function showTab(t){
   $("tFeed").classList.toggle("on",t==="feed");
 
   if(t==="feed"){
-
     $("feed").textContent="Loading...";
 
     try{
-
       const rows=await dbList(true);
 
       $("feed").textContent=rows.length?"":"No posts yet.";
@@ -2233,17 +2024,11 @@ async function showTab(t){
       rows.forEach(x=>{
         $("feed").appendChild(card(x,false));
       });
-
     }catch(e){
-
       $("feed").textContent="Error: "+e.message;
-
     }
-
   }else{
-
     requestAnimationFrame(fit);
-
   }
 }
 
