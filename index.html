@@ -375,13 +375,14 @@ input[type=color]{
   pointer-events:none;
 }
 
-/* Sliders now sit BELOW the canvas */
+/* ===== BRUSH AND OPACITY CONTROLS ===== */
 
 .canvas-controls{
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:12px;
   margin-top:10px;
+  margin-bottom:10px;
 }
 
 .canvas-control{
@@ -705,6 +706,53 @@ input[type=color]{
   .brand-title{font-size:17px}
 }
 
+/* ===== PORTRAIT CANVAS SPACE FIX ===== */
+
+@media(max-width:600px) and (orientation:portrait){
+
+  /* Keep the other interface panels compact */
+  .wrap{
+    width:88%;
+    max-width:350px;
+  }
+
+  /* Let the canvas panel extend beyond the narrow wrapper */
+  #stage-panel{
+    width:calc(100vw - 16px);
+    max-width:none;
+    margin-left:calc((100% - (100vw - 16px))/2);
+    margin-right:0;
+    padding:9px;
+  }
+
+  /* Restore a large, comfortable drawing area */
+  #stage{
+    width:100%;
+    height:58dvh;
+    min-height:340px;
+    max-height:650px;
+  }
+
+  /* Keep the controls above the canvas */
+  .canvas-controls{
+    grid-template-columns:1fr 1fr;
+    gap:8px;
+    margin-top:8px;
+    margin-bottom:10px;
+  }
+
+  .canvas-control{
+    min-width:0;
+    padding:8px;
+    font-size:11px;
+  }
+
+  .canvas-control input{
+    width:100%;
+    min-width:0;
+  }
+}
+
 /* ===== ACCESSIBILITY ===== */
 
 @media(prefers-reduced-motion:reduce){
@@ -844,10 +892,7 @@ input[type=color]{
     <section class="panel" id="stage-panel">
       <h2 class="panel-title">Canvas</h2>
 
-      <div id="stage">
-        <div id="world"></div>
-      </div>
-
+      <!-- Brush and opacity controls are ABOVE the canvas -->
       <div class="canvas-controls">
         <label class="canvas-control">
           Brush Size
@@ -858,6 +903,10 @@ input[type=color]{
           Opacity
           <input type="range" id="op" min="5" max="100" value="100">
         </label>
+      </div>
+
+      <div id="stage">
+        <div id="world"></div>
       </div>
     </section>
 
